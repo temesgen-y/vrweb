@@ -21,7 +21,7 @@ export const company = {
 
 /** Policy dates (ISO format). */
 export const policyDates = {
-  privacy: { effective: "2026-10-19" as string | null, lastUpdated: "2026-10-19" },
+  privacy: { effective: "2026-10-19" as string | null, lastUpdated: "2026-12-27" },
   childSafety: { effective: "2026-11-10" as string | null, lastUpdated: "2026-11-10" },
 };
 

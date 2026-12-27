@@ -182,6 +182,20 @@ export const privacyPolicy: LegalDocument = {
             Where sensitive information is processed, Verity will apply appropriate safeguards and any consent or other
             legal requirements applicable to that processing.
           </p>
+          <h3>2.8 Identity Verification and Liveness Checks</h3>
+          <p>
+            If you choose to verify your identity, we collect a photo of your identity document and a selfie video. An
+            authorized reviewer uses them to confirm your identity.
+          </p>
+          <p>
+            If you choose to complete a liveness check, we also collect a short, silent video of your face while you
+            perform simple actions. An authorized reviewer compares it with your identity verification. We do not use
+            automated facial recognition for this check.
+          </p>
+          <p>
+            Liveness videos are not public. They are deleted once reviewed, or after about 30 days if not reviewed. We
+            keep the result of the check. These checks are optional.
+          </p>
         </>
       ),
     },
